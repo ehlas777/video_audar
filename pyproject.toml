@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "videoaudar"
+version = "0.1.0"
+description = "Gemini-powered video to Kazakh dubbing pipeline."
+requires-python = ">=3.12"
+dependencies = [
+  "google-genai>=1.13.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.2.0",
+]
+
+[project.scripts]
+videoaudar = "videoaudar.cli:main"
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
+

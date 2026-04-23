@@ -1,0 +1,16 @@
+# Directories
+out-web/
+OUTPUT_DIR/
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Files
+.DS_Store
+*.pyc
+*.pyo
+*.pyd
+.env
+*.log
